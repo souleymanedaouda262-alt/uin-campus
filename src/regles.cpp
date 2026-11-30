@@ -9,7 +9,7 @@ Mention mentionPour(double moyenne)
             ++rang;
         }
     }
-    return static_cast<Mention>(rang);
+    return statizc_cast<Mention>(rang);
 }
 std::string_view libelle(Mention mention)
 {
